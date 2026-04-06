@@ -125,50 +125,50 @@
         <div class="p-medical-hours__content">
           <div class="p-medical-hours__schedule-wrapper js-slide-up02">
             <div class="p-medical-hours__schedule">
-              <table class="p-medical-hours__schedule-table">
-                <tbody class="p-medical-hours__schedule-tbody">
-                  <tr class="p-medical-hours__schedule-tr u-bg-green01">
-                    <td class="p-medical-hours__schedule-td"></td>
-                    <td class="p-medical-hours__schedule-td u-color-white">月</td>
-                    <td class="p-medical-hours__schedule-td u-color-white">火</td>
-                    <td class="p-medical-hours__schedule-td u-color-white">水</td>
-                    <td class="p-medical-hours__schedule-td u-color-white">木</td>
-                    <td class="p-medical-hours__schedule-td u-color-white">金</td>
-                    <td class="p-medical-hours__schedule-td u-color-white">土</td>
-                    <td class="p-medical-hours__schedule-td u-color-white">日祝</td>
-                  </tr>
-                  <tr class="p-medical-hours__schedule-tr">
-                    <td class="p-medical-hours__schedule-td">午前診</td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-green">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-green">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-green">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-green">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-green">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-green">●</span></td>
-                    <td class="p-medical-hours__schedule-td">ー</td>
-                  </tr>
-                  <tr class="p-medical-hours__schedule-tr">
-                    <td class="p-medical-hours__schedule-td p-medical-hours__schedule-td-small">予防接種・健診</td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-red">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-red">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-red">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-red">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-red">●</span></td>
-                    <td class="p-medical-hours__schedule-td">ー</td>
-                    <td class="p-medical-hours__schedule-td">ー</td>
-                  </tr>
-                  <tr class="p-medical-hours__schedule-tr">
-                    <td class="p-medical-hours__schedule-td">夕診</td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-blue">●</span></td>
-                    <td class="p-medical-hours__schedule-td">ー</td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-blue">●</span></td>
-                    <td class="p-medical-hours__schedule-td"><span class="u-color-blue">●</span></td>
-                    <td class="p-medical-hours__schedule-td">ー</td>
-                    <td class="p-medical-hours__schedule-td">ー</td>
-                    <td class="p-medical-hours__schedule-td">ー</td>
-                  </tr>
-                </tbody>
-              </table>
+              <table class="l-footer__schedule-table">
+								<tbody class="l-footer__schedule-tbody">
+									<tr class="l-footer__schedule-tr u-bg-green01">
+										<td class="l-footer__schedule-td"></td>
+										<td class="l-footer__schedule-td u-color-white">月</td>
+										<td class="l-footer__schedule-td u-color-white">火</td>
+										<td class="l-footer__schedule-td u-color-white">水</td>
+										<td class="l-footer__schedule-td u-color-white">木</td>
+										<td class="l-footer__schedule-td u-color-white">金</td>
+										<td class="l-footer__schedule-td u-color-white">土</td>
+										<td class="l-footer__schedule-td u-color-white">日祝</td>
+									</tr>
+									<tr class="l-footer__schedule-tr">
+										<td class="l-footer__schedule-td">午前診</td>
+										<td class="l-footer__schedule-td"><span class="u-color-green">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-green">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-green">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-green">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-green">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-green">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-green">●</span></td>
+									</tr>
+									<tr class="l-footer__schedule-tr">
+										<td class="l-footer__schedule-td l-footer__schedule-td-small">予防接種・健診</td>
+										<td class="l-footer__schedule-td"><span class="u-color-red">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-red">ー</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-red">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-red">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-red">ー</span></td>
+										<td class="l-footer__schedule-td">ー</td>
+										<td class="l-footer__schedule-td">ー</td>
+									</tr>
+									<tr class="l-footer__schedule-tr">
+										<td class="l-footer__schedule-td">夕診</td>
+										<td class="l-footer__schedule-td"><span class="u-color-blue">●</span></td>
+										<td class="l-footer__schedule-td">ー</td>
+										<td class="l-footer__schedule-td"><span class="u-color-blue">●</span></td>
+										<td class="l-footer__schedule-td"><span class="u-color-blue">●</span></td>
+										<td class="l-footer__schedule-td">ー</td>
+										<td class="l-footer__schedule-td">ー</td>
+										<td class="l-footer__schedule-td">ー</td>
+									</tr>
+								</tbody>
+							</table>
             </div>
             <p class="p-medical-hours__schedule-info"><span class="u-color-green">●</span> 09:00-12:00（土のみ13時まで）<br><span class="u-color-red">●</span> 14:00-15:30　<span class="u-color-blue">●</span> 16:00-19:00</p>
           </div>
