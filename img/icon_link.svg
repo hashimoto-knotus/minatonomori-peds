@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 7.88">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #42473f;
+      }
+    </style>
+  </defs>
+  <g id="_レイヤー_1-2" data-name="レイヤー 1">
+    <g>
+      <path class="cls-1" d="M7.5.5H1.41v5.99h6.09V.5h0ZM1.99,5.92V1.08h4.92v4.84H1.99Z"/>
+      <polygon class="cls-1" points=".59 1.88 0 1.88 0 7.88 6.09 7.88 6.09 7.3 5.51 7.3 .59 7.3 .59 4.76 .59 2.46 .59 1.88 .59 1.88"/>
+    </g>
+  </g>
+</svg>
